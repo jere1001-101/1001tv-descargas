@@ -1,42 +1,35 @@
+<img src="img/portada.webp" alt="1001tv" width="100%">
+
 <div align="center">
 
-<img src="img/portada.webp" alt="1001tv. Tu contenido preferido, en línea y sin spam invasivo" width="100%">
+TV en vivo, noticias, cine y series en una sola app para tu tele, tu móvil y tu PC.<br>
+Sin spam invasivo y sin crear cuentas.
 
-### TV en vivo, noticias, cine, series y videos en una sola pantalla<br>para tu tele, tu móvil y tu PC
-
-[![Descargar para Android](https://img.shields.io/badge/Android_TV_y_m%C3%B3vil-Descargar_APK-3dff7a?style=for-the-badge&logo=android&logoColor=white&labelColor=14151b)](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk)
-[![Descargar para Windows](https://img.shields.io/badge/Windows_10_y_11-Descargar-2ee6ff?style=for-the-badge&labelColor=14151b)](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe)
-
-[![Versión](https://img.shields.io/github/v/release/jere1001-101/1001tv-descargas?label=versi%C3%B3n&color=b23cff&labelColor=14151b)](https://github.com/jere1001-101/1001tv-descargas/releases/latest)
-![Gratis](https://img.shields.io/badge/precio-gratis-ffd23a?labelColor=14151b)
-![Sin registro](https://img.shields.io/badge/registro-no_hace_falta-ff3fa4?labelColor=14151b)
+<a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk"><img src="img/boton-android.png" alt="Descargar para Android" width="230"></a>&nbsp;&nbsp;<a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe"><img src="img/boton-windows.png" alt="Descargar para Windows" width="230"></a>
 
 </div>
 
-1001tv reúne medios comunes de entretenimiento en una interfaz pensada para el salón. Su objetivo es sencillo: que disfrutes contenido multimedia sin ventanas emergentes, redirecciones ni páginas engañosas.
+<br>
 
 <img src="img/tele-y-movil.webp" alt="1001tv en una tele, con el móvil usado como mando" width="100%">
 
-## Qué puedes hacer
+## Funciones
 
-| | |
-|---|---|
-| 📺 **TV en vivo** | Más de 7.000 canales de unos 175 países, ordenados por país y con el tuyo primero. |
-| 🎬 **Medios conocidos** | Pluto TV, Plex, ViX, YouTube, Twitch, RTVE Play, ARTE, DW, France 24 y más, desde un mismo sitio. |
-| ➕ **Tus propias fuentes** | Añade cualquier página web o lista IPTV (M3U). |
-| 📱 **El móvil como mando** | Controla la tele o el PC, mueve un puntero en las páginas y escribe con el teclado del móvil. |
-| 🔄 **Perfiles que se comparten** | Envía o sincroniza tus páginas con otros aparatos por Wi-Fi, o por Bluetooth entre aparatos Android. |
-| 📡 **Pasar la app a otros aparatos** | El móvil detecta teles y TV Box de tu red, y también entrega la versión de Windows a un PC. |
+- **TV en vivo.** Más de 7.000 canales ordenados por país, con el tuyo primero.
+- **Medios conocidos.** Pluto TV, Plex, ViX, YouTube, Twitch, RTVE Play y más.
+- **Tus propias fuentes.** Añade cualquier página web o lista IPTV (M3U).
+- **El móvil como mando.** Controla la tele o el PC y escribe con el teclado del móvil.
+- **Perfiles que se comparten.** Envía o sincroniza tus páginas por Wi-Fi, o por Bluetooth entre aparatos Android.
 
-<img src="img/en-vivo.webp" alt="Sección En vivo, con canales por país" width="100%">
+<img src="img/en-vivo.webp" alt="Sección En vivo, con canales ordenados por país" width="100%">
 
-## Cómo te protege
+## Protección
 
-- **Frena ventanas emergentes y saltos a otros sitios.** Si una página lo intenta, tú decides si lo permites.
-- **Filtra anuncios invasivos y rastreadores** con listas que se actualizan solas.
-- **Vigila más de 200.000 sitios** conocidos de estafa y malware.
-- **Aísla cada página.** No puede usar tu cámara, micrófono o ubicación, ni descargar archivos.
-- **Comparte con cifrado y con tu permiso.** Los dos aparatos muestran un código, y nada entra si no lo aceptas.
+- Frena ventanas emergentes y saltos a otros sitios. Tú decides si los permites.
+- Filtra anuncios invasivos y rastreadores con listas que se actualizan solas.
+- Vigila más de 200.000 sitios conocidos de estafa y malware.
+- Las páginas no pueden usar tu cámara, micrófono o ubicación, ni descargar archivos.
+- La conexión entre aparatos va cifrada, y nada entra si no lo aceptas.
 
 Ningún bloqueador es perfecto: puede aparecer algún anuncio, sobre todo los que forman parte del propio video.
 
@@ -44,56 +37,22 @@ Ningún bloqueador es perfecto: puede aparecer algún anuncio, sobre todo los qu
 
 ## Instalación
 
-<details open>
-<summary><b>Móvil Android</b> (Android 7 o superior)</summary>
+**Móvil Android** (7 o superior). Descarga el [APK](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk), ábrelo y permite la instalación cuando Android lo pida.
 
-1. Descarga el [APK](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk) y ábrelo.
-2. Permite instalar aplicaciones desde tu navegador cuando Android lo pida.
+**Android TV, Google TV, Fire TV y TV Box.** En el móvil, toca el icono del mando y elige *Mi tele no tiene 1001tv: instalarla*. También puedes abrir esta página en la tele y descargar el APK.
 
-Las versiones nuevas te llegan dentro de la app, con el botón **Versión nueva**.
+**Windows 10 u 11** (64 bits). Descarga el [instalador](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe) y ábrelo. O pásalo desde el móvil: toca el icono del mando y elige *Mi PC no tiene 1001tv: instalarla*. Si Windows pregunta por la red, permite las redes privadas.
 
-</details>
+Para usar el móvil como mando, abre 1001tv en los dos aparatos con la misma red Wi-Fi, crea un perfil en cada uno y comprueba que muestran el mismo código.
 
-<details>
-<summary><b>Android TV, Google TV, Fire TV y TV Box</b></summary>
+Android avisa dentro de la app cuando hay una versión nueva. En Windows, descárgala de nuevo desde aquí.
 
-- **Desde el móvil:** abre 1001tv, toca el icono del mando y elige **Mi tele no tiene 1001tv: instalarla**.
-- **Desde la tele:** abre esta página en su navegador, o en la app Downloader, y descarga el APK.
+### Si aparece un aviso al instalar
 
-</details>
+Es habitual: 1001tv no está en Google Play y el instalador de Windows no tiene firma comercial, así que puede ser un falso positivo. Descárgala solo desde esta página y, si Google Play Protect ofrece analizarla, acepta.
 
-<details>
-<summary><b>PC con Windows 10 u 11</b> (64 bits)</summary>
-
-**Desde esta página:**
-
-1. Descarga el [instalador](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe) y ábrelo.
-2. Si Windows pregunta por la red, permite **redes privadas** para usar el mando y compartir páginas.
-
-**Desde el móvil:** en 1001tv, toca el icono del mando, elige **Mi PC no tiene 1001tv: instalarla** y escribe en el PC la dirección que aparece.
-
-En Windows, las versiones nuevas se instalan descargando de nuevo desde aquí.
-
-</details>
-
-### ¿Sale un aviso al instalar?
-
-Es habitual: 1001tv no está en Google Play y el instalador de Windows no tiene firma comercial, así que puede tratarse de un falso positivo. Para ir sobre seguro:
-
-- Descárgala solo desde esta página.
-- Si Google Play Protect ofrece analizarla, acepta.
-- Cada [versión publicada](https://github.com/jere1001-101/1001tv-descargas/releases/latest) muestra la huella SHA-256 de sus archivos, para comprobar que tu descarga es la original.
-- Si tu antivirus la marca como dañina, no la instales y [avísanos](https://github.com/jere1001-101/1001tv-descargas/issues).
-
-## Conectar el móvil con la tele o el PC
-
-1. Conecta los dos aparatos a la misma red Wi-Fi y abre 1001tv en ambos.
-2. Crea un perfil en cada uno. Solo es un nombre y un color: no hay cuentas ni contraseñas.
-3. En el móvil, toca el icono del mando y elige el aparato.
-4. Comprueba que aparece el mismo código en las dos pantallas y acepta.
+Si tu antivirus la marca como dañina, no la instales y [avísanos](https://github.com/jere1001-101/1001tv-descargas/issues). Cada [versión publicada](https://github.com/jere1001-101/1001tv-descargas/releases/latest) muestra la huella SHA-256 de sus archivos.
 
 ## Sobre el contenido
 
-1001tv no aloja ni vende contenido: abre las páginas y señales públicas de cada medio. Los canales en vivo vienen de índices públicos de terceros, por lo que algunos pueden fallar, cambiar o verse solo en su país. Algunos servicios piden cuenta propia.
-
-Los nombres y logos pertenecen a sus dueños. 1001tv no está afiliada a ellos.
+1001tv no aloja ni vende contenido: abre páginas y señales públicas de cada medio. Los canales vienen de índices de terceros y algunos pueden fallar o verse solo en su país. Algunos servicios piden cuenta propia. Los nombres y logos pertenecen a sus dueños, sin afiliación con 1001tv.
