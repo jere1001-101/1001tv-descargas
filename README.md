@@ -45,7 +45,7 @@ Ningún bloqueador es perfecto: puede aparecer algún anuncio, sobre todo los qu
 
 Para usar el móvil como mando, abre 1001tv en los dos aparatos con la misma red Wi-Fi, crea un perfil en cada uno y comprueba que muestran el mismo código.
 
-Android avisa dentro de la app cuando hay una versión nueva. En Windows, descárgala de nuevo desde aquí.
+Cuando hay una versión nueva, la app muestra el botón **Versión nueva**, en Android y en Windows. Si tu versión de Windows es la 0.8.0 o anterior, descárgala una vez más desde aquí.
 
 ### Si aparece un aviso al instalar
 
