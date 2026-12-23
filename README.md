@@ -26,7 +26,7 @@
 | ➕ **Tus propias fuentes** | Añade cualquier página web o lista IPTV (M3U). |
 | 📱 **El móvil como mando** | Controla la tele o el PC, mueve un puntero en las páginas y escribe con el teclado del móvil. |
 | 🔄 **Perfiles que se comparten** | Envía o sincroniza tus páginas con otros aparatos por Wi-Fi, o por Bluetooth entre aparatos Android. |
-| 📡 **Instalar en la tele** | El móvil detecta teles y TV Box de tu red y te ayuda a pasarles la app. |
+| 📡 **Pasar la app a otros aparatos** | El móvil detecta teles y TV Box de tu red, y también entrega la versión de Windows a un PC. |
 
 <img src="img/en-vivo.webp" alt="Sección En vivo, con canales por país" width="100%">
 
@@ -65,8 +65,12 @@ Las versiones nuevas te llegan dentro de la app, con el botón **Versión nueva*
 <details>
 <summary><b>PC con Windows 10 u 11</b> (64 bits)</summary>
 
+**Desde esta página:**
+
 1. Descarga el [instalador](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe) y ábrelo.
 2. Si Windows pregunta por la red, permite **redes privadas** para usar el mando y compartir páginas.
+
+**Desde el móvil:** en 1001tv, toca el icono del mando, elige **Mi PC no tiene 1001tv: instalarla** y escribe en el PC la dirección que aparece.
 
 En Windows, las versiones nuevas se instalan descargando de nuevo desde aquí.
 
