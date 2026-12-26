@@ -5,7 +5,9 @@
 TV en vivo, noticias, cine y series en una sola app para tu tele, tu móvil y tu PC.<br>
 Sin spam invasivo y sin crear cuentas.
 
-<a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk"><img src="img/boton-android.png" alt="Descargar para Android" width="230"></a>&nbsp;&nbsp;<a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe"><img src="img/boton-windows.png" alt="Descargar para Windows" width="230"></a>
+<a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-completa.apk"><img src="img/boton-android.png" alt="Descargar para Android" width="230"></a>&nbsp;&nbsp;<a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-windows.exe"><img src="img/boton-windows.png" alt="Descargar para Windows" width="230"></a>
+
+<sub>¿Una tele, un móvil antiguo o «app no instalada»? Usa la <a href="https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk">versión ligera (7 MB)</a>.</sub>
 
 </div>
 
@@ -37,7 +39,7 @@ Ningún bloqueador es perfecto: puede aparecer algún anuncio, sobre todo los qu
 
 ## Instalación
 
-**Móvil Android** (7 o superior). Descarga el [APK](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk), ábrelo y permite la instalación cuando Android lo pida.
+**Móvil Android** (8 o superior, 64 bits). Descarga la [versión completa](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv-completa.apk), con el motor propio (112 MB). En móviles más antiguos, la [ligera](https://github.com/jere1001-101/1001tv-descargas/releases/latest/download/1001tv.apk), ábrelo y permite la instalación cuando Android lo pida.
 
 **Android TV, Google TV, Fire TV y TV Box.** En el móvil, toca el icono del mando y elige *Mi tele no tiene 1001tv: instalarla*. También puedes abrir esta página en la tele y descargar el APK.
 
